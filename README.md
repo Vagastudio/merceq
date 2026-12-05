@@ -176,6 +176,23 @@ tested: a tool plants deliberate bugs in the code, one at a time, and checks
 that some test fails. On the card offload module, 9 out of 10 planted bugs
 are caught by tests; the ones that slip through are reviewed and get new tests.
 
+**Handing off to three editors, each with its own rules.** Final Cut Pro,
+DaVinci Resolve and Premiere Pro each need a different file format, and each
+is unforgiving in its own way. Every duration has to land on a frame boundary,
+in the right frame rate: the project's for the timeline, the clip's own for
+the source, or Final Cut warns that the edit isn't on a frame. Drop-frame
+timecode has to be marked as such. An iPhone HDR (HLG) clip described as
+standard Rec. 709 opens with blown-out colours, because Final Cut then doesn't
+convert it; described correctly, it conforms on its own. Each of these was
+found by opening real projects in the real apps, fixed, and locked in with a
+test.
+
+**A copy that survives a power cut.** Offload is built to be interrupted. If a
+card is pulled, a drive disconnects or the Mac shuts down mid-copy, nothing
+half-written is ever counted as done. When the card or the Mac comes back, the
+job resumes where it stopped, and files that were already copied and verified
+are not copied again.
+
 **Heavy work that doesn't take over your Mac.** Visual indexing, speech
 recognition and on-screen text reading are all heavy. A scheduler sizes the
 work to the Mac's memory, runs visual indexing first so search becomes useful
