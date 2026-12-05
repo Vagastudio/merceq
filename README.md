@@ -216,5 +216,6 @@ interacting with the app.
 
 <p align="center">
   Designed and built solo in Türkiye by <a href="https://github.com/Vagatender">Mustafa Arslan</a> · <a href="https://vagastudio.io">Vaga Studio</a><br>
-  <sub>No team, no funding. Built with Claude Code and Codex.</sub>
+  <sub>No team, no funding. Built with Claude Code and Codex.</sub><br>
+  <sub><a href="mailto:support@vagastudio.io">support@vagastudio.io</a></sub>
 </p>
