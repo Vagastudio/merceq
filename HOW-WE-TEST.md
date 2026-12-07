@@ -65,6 +65,17 @@ recorded as harmless (for example, a change that only affects a log line).
 Before a release goes out, the shipped app itself is checked: its Apple
 signature and notarization, its bundled helpers and its update key.
 
+## Security model
+
+Your footage, transcripts and search indexes stay on your Mac and are never
+uploaded. Merceq does not add its own encryption on top: the library is stored
+like your footage itself, protected by macOS FileVault. Merceq is signed with a
+Developer ID, notarized by Apple and runs with the Hardened Runtime. It is not
+sandboxed, because it works directly with camera cards, external drives and
+watched folders. Instead, it asks for as little as possible: the main app holds
+a single entitlement (a Keychain group for the licence), and all ten helper
+programs are signed with none.
+
 ## Check it yourself
 
 - Watch when Merceq goes online with LuLu or Little Snitch.
