@@ -76,6 +76,23 @@ watched folders. Instead, it asks for as little as possible: the main app holds
 a single entitlement (a Keychain group for the licence), and all ten helper
 programs are signed with none.
 
+## If footage goes missing
+
+Merceq never deletes your original footage on its own, and never deletes it
+permanently. Moving clips to the macOS Trash always starts with your
+confirmation, and if a drive has no Trash to undo from, the file stays where it
+is. Moving footage to another drive copies and verifies it first, and only then
+sends the original to the Trash. The only files Merceq deletes outright are its
+own: half-finished temporary copies, previews it can rebuild, old automatic
+catalog backups and old update packages.
+
+So a clip that seems lost is almost always in the Trash, on a drive that isn't
+plugged in, or in the place it was copied or moved to, and every copy leaves a
+record and an MHL report that shows where it went. The user guide walks through
+these steps under "One of my videos is missing" in
+[Troubleshooting](https://vagastudio.io/merceq/guide). If you still can't find
+it, write to support@vagastudio.io and we'll trace it with you.
+
 ## Check it yourself
 
 - Watch when Merceq goes online with LuLu or Little Snitch.
