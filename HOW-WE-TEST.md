@@ -10,7 +10,7 @@ change runs the full test suite, and if a single test fails, no release ships.
 2. **Nothing is "done" until it's verified.** During offload every file is read
    back and compared with the source, and an ASC MHL report is written.
 3. **Nothing leaves your Mac.** No cloud, no account. Video, frames, audio,
-   file names and search text are never sent anywhere. (The alpha's optional
+   file names and search text are never sent anywhere. (The beta program's optional
    diagnostics send only counts and technical details, with your permission.)
 
 ## What we test for
