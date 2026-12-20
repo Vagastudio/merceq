@@ -27,12 +27,12 @@
 
 ## Why I built it
 
-For years I worked behind the bar and ran the social media for the same bars
-at the same time. I filmed every night with two or three cameras, usually a
-phone, an action camera and a main camera, and came home with hundreds of clips
-spread across cards and devices. Filming was the easy part. Copying everything
+I work behind the bar and run the social media for the same bars, and I have
+for years. I film every night with two or three cameras, usually a
+phone, an action camera and a main camera, and come home with hundreds of clips
+spread across cards and devices. Filming is the easy part. Copying everything
 safely, going through every camera's footage and finding the few seconds worth
-posting took longer than the night itself.
+posting takes longer than the night itself.
 
 The tools I tried didn't fit that job. Editors are built for cutting, not for
 sorting a whole shoot. Cloud services wanted my footage uploaded. Photo apps
