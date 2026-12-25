@@ -139,12 +139,14 @@ See [HOW-WE-TEST.md](HOW-WE-TEST.md).
   embeddings on your Mac; typing "airplane" is a vector search, not a tag
   lookup. Speech and on-screen text are indexed the same way, locally.
 - **A scheduler that respects your Mac.** Heavy work is sized to your RAM,
-  visual indexing comes first, and speech and text reading wait quietly in the
-  background until you stop interacting.
+  visual indexing comes first, and speech and text reading follow in the
+  background. The queue pauses while you're previewing a clip.
 - **Native playback.** 4K HDR clips play through Apple's own video stack
   (AVPlayer), not a web video element.
-- **Offline licensing without phoning home.** Licenses are signed certificates
-  bound to a key in your Mac's Secure Enclave. No heartbeat, no account.
+- **Licensing that works offline.** Licenses are signed certificates bound to a
+  key in your Mac's Secure Enclave, and there's no account. A quiet check with
+  the license server keeps the certificate current; being offline never locks
+  your library.
 - **Signed updates.** Every update package is signed and checked against a key
   built into the app before it installs.
 
@@ -196,8 +198,8 @@ are not copied again.
 **Heavy work that doesn't take over your Mac.** Visual indexing, speech
 recognition and on-screen text reading are all heavy. A scheduler sizes the
 work to the Mac's memory, runs visual indexing first so search becomes useful
-quickly, and holds speech and text reading in the background until you stop
-interacting with the app.
+quickly, and lets speech and text reading follow in the background. While
+you're previewing a clip, the queue steps aside so playback comes first.
 
 ## Stack
 
